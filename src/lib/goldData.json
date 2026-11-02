@@ -1,22 +1,22 @@
 {
-  "priceAsOfLabel": "ราคาปิด 12 ต.ค. 2569",
-  "price": 4217.1,
+  "priceAsOfLabel": "ราคาปิด 2 พ.ย. 2569",
+  "price": 3914.7,
   "priceSource": "COMEX Gold Futures (GC=F) ผ่าน Yahoo Finance",
   "trend": "downtrend",
   "trendLabel": "แนวโน้มขาลง",
   "buyZone": {
-    "price": 4170.366536458334,
-    "rationale": "แนวรับที่ใกล้ราคาปัจจุบันที่สุดจากทุก indicator ด้านล่าง คือ Pivot S1 (4,170.37)"
+    "price": 3839.399983723958,
+    "rationale": "แนวรับที่ใกล้ราคาปัจจุบันที่สุดจากทุก indicator ด้านล่าง คือ Pivot S1 (3,839.40)"
   },
   "sellZone": {
-    "price": 4247.966634114584,
-    "rationale": "แนวต้านที่ใกล้ราคาปัจจุบันที่สุดจากทุก indicator ด้านล่าง คือ Pivot R1 (4,247.97)"
+    "price": 3926.398552071809,
+    "rationale": "แนวต้านที่ใกล้ราคาปัจจุบันที่สุดจากทุก indicator ด้านล่าง คือ Bollinger Band ล่าง (3,926.40)"
   },
   "indicators": [
     {
       "key": "movingAverage",
       "name": "SMA 50 / SMA 200",
-      "value": "SMA50 4,379.17 · SMA200 4,546.58",
+      "value": "SMA50 4,279.48 · SMA200 4,515.77",
       "signal": "bearish",
       "signalLabel": "Death Cross โซนขาลง",
       "description": "เปรียบเทียบเส้นค่าเฉลี่ยเคลื่อนที่ระยะสั้น (50 วัน) กับระยะยาว (200 วัน) เพื่อดูทิศทางแนวโน้มหลัก"
@@ -24,7 +24,7 @@
     {
       "key": "ema20",
       "name": "EMA 20",
-      "value": "4,251.90",
+      "value": "4,090.18",
       "signal": "bearish",
       "signalLabel": "ราคาอยู่ใต้ EMA 20",
       "description": "ค่าเฉลี่ยเคลื่อนที่แบบถ่วงน้ำหนัก 20 วัน ใช้ดูแนวโน้มระยะสั้น"
@@ -32,15 +32,15 @@
     {
       "key": "rsi",
       "name": "RSI (14)",
-      "value": "43.6",
-      "signal": "neutral",
-      "signalLabel": "เป็นกลาง",
+      "value": "29.9",
+      "signal": "bullish",
+      "signalLabel": "Oversold (ขายมากเกินไป)",
       "description": "ดัชนีความแข็งแกร่งสัมพัทธ์ วัดภาวะซื้อ/ขายมากเกินไปในรอบ 14 วัน"
     },
     {
       "key": "macd",
       "name": "MACD (12,26,9)",
-      "value": "MACD -59.30 · Signal -58.28 · Hist -1.02",
+      "value": "MACD -82.22 · Signal -68.37 · Hist -13.85",
       "signal": "bearish",
       "signalLabel": "โมเมนตัมเป็นลบ",
       "description": "วัดโมเมนตัมจากส่วนต่างเส้นค่าเฉลี่ยเคลื่อนที่แบบเอ็กซ์โพเนนเชียล 12 และ 26 วัน"
@@ -48,23 +48,23 @@
     {
       "key": "bollinger",
       "name": "Bollinger Bands (20,2)",
-      "value": "บน 4,452.38 · กลาง 4,260.86 · ล่าง 4,069.34",
-      "signal": "neutral",
-      "signalLabel": "อยู่ในกรอบ",
+      "value": "บน 4,279.47 · กลาง 4,102.93 · ล่าง 3,926.40",
+      "signal": "bullish",
+      "signalLabel": "ราคาชนกรอบล่าง",
       "description": "กรอบเบี่ยงเบนมาตรฐาน 2 เท่ารอบค่าเฉลี่ย 20 วัน ใช้ดูความผันผวนและจุดกลับตัว"
     },
     {
       "key": "stochastic",
       "name": "Stochastic Oscillator (14,3)",
-      "value": "%K 39.8 · %D 32.8",
-      "signal": "neutral",
-      "signalLabel": "เป็นกลาง",
+      "value": "%K 10.4 · %D 10.9",
+      "signal": "bullish",
+      "signalLabel": "Oversold",
       "description": "เปรียบเทียบราคาปิดล่าสุดกับช่วงราคาสูงสุด-ต่ำสุดในรอบ 14 วัน"
     },
     {
       "key": "atr",
       "name": "ATR (14)",
-      "value": "84.95 (~2.0% ของราคา)",
+      "value": "78.06 (~2.0% ของราคา)",
       "signal": "neutral",
       "signalLabel": "ข้อมูลความผันผวน ไม่ใช่สัญญาณซื้อขาย",
       "description": "ช่วงเฉลี่ยที่ราคาแกว่งต่อวัน ใช้ประกอบการตั้งจุดตัดขาดทุน (stop-loss)"
@@ -72,7 +72,7 @@
     {
       "key": "fibonacci",
       "name": "Fibonacci Retracement",
-      "value": "61.8% 4,449.55 · 50% 4,355.20 · 38.2% 4,260.85",
+      "value": "61.8% 4,420.48 · 50% 4,317.15 · 38.2% 4,213.82",
       "signal": "neutral",
       "signalLabel": "วัดแนวต้านจากการเด้งในขาลง",
       "description": "ระดับแนวรับ/แนวต้านตามอัตราส่วนฟีโบนักชี จากจุดสูงสุด-ต่ำสุดในรอบ 90 วัน"
@@ -80,9 +80,9 @@
     {
       "key": "pivot",
       "name": "Pivot Points (Classic)",
-      "value": "P 4,202.03 · R1 4,247.97 · S1 4,170.37",
-      "signal": "bullish",
-      "signalLabel": "ราคาอยู่เหนือจุดหมุน",
+      "value": "P 3,938.80 · R1 3,998.30 · S1 3,839.40",
+      "signal": "bearish",
+      "signalLabel": "ราคาอยู่ใต้จุดหมุน",
       "description": "จุดหมุนคลาสสิกคำนวณจากราคาสูงสุด/ต่ำสุด/ปิดของวันก่อนหน้า"
     }
   ]

@@ -1,26 +1,26 @@
 {
-  "updatedAtLabel": "2 พ.ย. 2569",
+  "updatedAtLabel": "9 พ.ย. 2569",
   "stocks": {
     "SCC": {
-      "price": 250
+      "price": 239
     },
     "AP": {
-      "price": 7.8
+      "price": 8
     },
     "KTB": {
-      "price": 43.25
+      "price": 41.75
     },
     "LH": {
-      "price": 3.54
+      "price": 3.52
     },
     "TISCO": {
-      "price": 124.5
+      "price": 124
     },
     "SPALI": {
-      "price": 15.8
+      "price": 15.6
     },
     "TVO": {
-      "price": 28.25
+      "price": 28.75
     }
   }
 }

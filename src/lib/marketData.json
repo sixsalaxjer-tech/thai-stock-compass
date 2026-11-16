@@ -1,41 +1,41 @@
 {
-  "updatedAtLabel": "9 พ.ย. 2569",
+  "updatedAtLabel": "16 พ.ย. 2569",
   "stocks": {
     "PTT": {
-      "price": 38.5
+      "price": 38.4
     },
     "PTTEP": {
-      "price": 143.5
+      "price": 146
     },
     "KBANK": {
-      "price": 240
+      "price": 257
     },
     "SCB": {
-      "price": 149
+      "price": 155
     },
     "CPALL": {
-      "price": 46
+      "price": 49.2
     },
     "HMPRO": {
-      "price": 6.25
+      "price": 6.22
     },
     "ADVANC": {
-      "price": 338
+      "price": 343
     },
     "DELTA": {
-      "price": 184.5
+      "price": 184
     },
     "SCC": {
-      "price": 239
+      "price": 242
     },
     "AP": {
-      "price": 8
+      "price": 8.04
     },
     "BDMS": {
-      "price": 19.9
+      "price": 20.35
     },
     "BH": {
-      "price": 197.5
+      "price": 195
     }
   }
 }
